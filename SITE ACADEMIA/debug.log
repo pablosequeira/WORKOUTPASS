@@ -1,0 +1,6 @@
+[1008/205502.937:ERROR:registration_protocol_win.cc(108)] CreateFile: O sistema não pode encontrar o arquivo especificado. (0x2)
+[1008/205503.806:ERROR:registration_protocol_win.cc(108)] CreateFile: O sistema não pode encontrar o arquivo especificado. (0x2)
+[1008/205504.384:ERROR:crashpad_client_win.cc(868)] not connected
+[1008/205505.695:ERROR:registration_protocol_win.cc(108)] CreateFile: O sistema não pode encontrar o arquivo especificado. (0x2)
+[1008/205505.881:ERROR:crashpad_client_win.cc(868)] not connected
+[1008/205506.828:ERROR:registration_protocol_win.cc(108)] CreateFile: O sistema não pode encontrar o arquivo especificado. (0x2)
